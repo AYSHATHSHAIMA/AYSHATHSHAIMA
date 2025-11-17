@@ -5,7 +5,6 @@
 
 ### 👩‍💻 About Me
 - Full Stack Developer passionate about clean and user-friendly web apps  
-- Skilled in **React, Python, Django, Flask, SQL, HTML, CSS**  
 - Currently improving my skills in APIs and deployment  
 - Open to Work and collaboration  
 
@@ -25,8 +24,7 @@
 - **LinkedIn:** https://www.linkedin.com/in/ayshath-shaima-76ba75353/
 
 ---
-
-### ⭐ Quote  
+ 
 **“Consistency is the secret ingredient for success.”**
 
 <!--
