@@ -4,14 +4,15 @@
 ---
 
 ### 👩‍💻 About Me
-- Full Stack Developer passionate about clean and user-friendly web apps  
-- Currently improving my skills in APIs and deployment  
-- Open to Work and collaboration  
+Full Stack Developer | React, Next.js, Django, Python
+Building scalable and user-friendly web applications with responsive front-end interfaces, robust back-end APIs, and strong Testing & QA skills (Manual & Functional Testing, Test Case Preparation, Regression Testing). Experienced in RESTful API development, database management (MySQL & PostgreSQL), and writing clean, maintainable code.
+
+Currently enhancing skills in deployment and modern web technologies. Open to collaboration and contributing to practical projects.
 
 ---
 
 ### 🛠️ Skills
-**Frontend:** : HTML5, CSS3, Bootstrap, JavaScript, React, Redux, TypeScript, Next.js, MUI, RUI  
+**Frontend:** : HTML5, CSS3, Bootstrap, JavaScript, React, Redux, TypeScript, Next.js, MUI, RUI,Nest.js
 **Backend:** Python, Django, Flask  
 **Database:** MySQL, PostgreSQL  
 **Tools:** Git, GitHub, VS Code, Postman  
